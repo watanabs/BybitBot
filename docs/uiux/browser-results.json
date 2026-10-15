@@ -1,0 +1,32 @@
+{
+  "browser": "Microsoft Edge / Chromium emulation",
+  "physicalIPhone": false,
+  "checks": [
+    "Fresh tab follows running Paper; no startup POST",
+    "Chart-first phone layout keeps one chart, two open metrics, expandable account/risk and a slim control dock",
+    "Explicit Demo mismatch locks global controls; reload retains view without POST",
+    "Repeated pause tap sends one POST; completion follows confirmed state",
+    "Another-device mode change rejects stale stop and refreshes context",
+    "Fresh tab follows Live with real-money warning",
+    "Exact LIVE and SELL confirmations include mode and pair",
+    "Rejected edits retain values and inline error; discard guard; saving sends one POST",
+    "Hash routing and browser Back restore destination",
+    "Connection loss marks Last known and disables controls; explicit Retry recovers",
+    "403 blocks controls with account guidance and Reload session",
+    "Uncertain POST is never retried; reconciliation uses GET only",
+    "All 10 chart intervals remain; mouse and keyboard inspect returned points without POST",
+    "Unavailable chart has explicit empty/error state",
+    "Offline Demo, paused, loss gate, pending, stopped holdings and dust fixtures exercised",
+    "Phone trade cards, filters, confirmed/submitted labels and accurate 5-event CSV export",
+    "Research progress, chronological validation statistics, synthetic source and ineligible model labels",
+    "Empty journal states and truthful zero-event export count",
+    "All four destinations fit 320×844 without page overflow",
+    "All four destinations fit 375×844 without page overflow",
+    "All four destinations fit 390×844 without page overflow",
+    "All four destinations fit 430×844 without page overflow",
+    "All four destinations fit 844×390 without page overflow",
+    "All four destinations fit 1280×800 without page overflow",
+    "All four destinations fit 1440×900 without page overflow",
+    "No uncaught JavaScript errors"
+  ]
+}

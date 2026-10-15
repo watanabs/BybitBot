@@ -1,0 +1,6 @@
+timestamp,mode,symbol,kind,side,signal,reason,message,qty,filled_qty,value,equity
+"1791891775242","paper","BTCUSDT","signal","","Hold","No new completed-candle EMA crossover","","","","",""
+"1791891716242","paper","BTCUSDT","fill","Buy","","Confirmed synthetic fixture fill","","0.00025","","16",""
+"1791891715242","paper","BTCUSDT","intent","Buy","","Synthetic request; awaiting confirmation","","0.00025","","16",""
+"1791891656242","paper","BTCUSDT","error","","","","Fixture connection recovered; no real exchange used","","","",""
+"1791891596242","paper","BTCUSDT","signal","","Buy","Bullish EMA crossover in fixture history","","","","",""

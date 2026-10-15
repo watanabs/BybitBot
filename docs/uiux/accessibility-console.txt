@@ -1,0 +1,9 @@
+Fake Demo start/pause/resume/stop, Stop warning, Escape and focus restoration
+Reduced-height confirmation remains scrollable; controls reachable, modal focus contained, action bar hidden
+Visible controls at least 44×44 CSS px; inputs 16 px; active destination announced
+Measured text token contrast >=4.5:1; interactive border contrast >=3:1
+Simulated hidden/foreground/pageshow reconcile using GET only; hidden controls lock
+Slow status requests do not overlap
+Fresh dashboard reachability remains distinct from delayed engine heartbeat and stale quotes
+Touch tap inspects actual fixture points
+Older running backend locks controls and explains safe restart requirement

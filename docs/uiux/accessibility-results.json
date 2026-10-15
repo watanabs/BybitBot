@@ -1,0 +1,75 @@
+{
+  "browser": "Microsoft Edge / Chromium emulation",
+  "checks": [
+    "Fake Demo start/pause/resume/stop, Stop warning, Escape and focus restoration",
+    "Reduced-height confirmation remains scrollable; controls reachable, modal focus contained, action bar hidden",
+    "Visible controls at least 44×44 CSS px; inputs 16 px; active destination announced",
+    "Measured text token contrast >=4.5:1; interactive border contrast >=3:1",
+    "Simulated hidden/foreground/pageshow reconcile using GET only; hidden controls lock",
+    "Slow status requests do not overlap",
+    "Fresh dashboard reachability remains distinct from delayed engine heartbeat and stale quotes",
+    "Touch tap inspects actual fixture points",
+    "Older running backend locks controls and explains safe restart requirement"
+  ],
+  "contrast": [
+    {
+      "foreground": "--text",
+      "background": "--bg",
+      "ratio": 16.77
+    },
+    {
+      "foreground": "--text",
+      "background": "--panel",
+      "ratio": 15.42
+    },
+    {
+      "foreground": "--muted",
+      "background": "--bg",
+      "ratio": 9.18
+    },
+    {
+      "foreground": "--muted",
+      "background": "--panel",
+      "ratio": 8.44
+    },
+    {
+      "foreground": "--green",
+      "background": "--bg",
+      "ratio": 14.13
+    },
+    {
+      "foreground": "--green",
+      "background": "--panel",
+      "ratio": 12.99
+    },
+    {
+      "foreground": "--danger",
+      "background": "--bg",
+      "ratio": 9.05
+    },
+    {
+      "foreground": "--danger",
+      "background": "--panel",
+      "ratio": 8.32
+    },
+    {
+      "foreground": "--yellow",
+      "background": "--bg",
+      "ratio": 11.95
+    },
+    {
+      "foreground": "--yellow",
+      "background": "--panel",
+      "ratio": 10.99
+    },
+    {
+      "foreground": "control border #607866",
+      "background": "#172019",
+      "ratio": 3.48
+    }
+  ],
+  "limitations": [
+    "Not an automated WCAG certification",
+    "Physical iPhone Safari, VoiceOver, native keyboard, touch drag/vertical scroll and safe areas require device verification"
+  ]
+}
